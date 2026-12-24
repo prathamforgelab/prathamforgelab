@@ -1,3 +1,5 @@
+<img align="right" width="160" src="assets/pratham-gupta-profile.jpg" alt="Professional portrait of Pratham Gupta" />
+
 # Pratham Gupta
 
 **Computer Science and AI student · Software engineering · PSIT Kanpur (2024–2028)**
