@@ -2,9 +2,9 @@
 
 # Pratham Gupta
 
-**Computer Science and AI student · Software engineering · PSIT Kanpur (2024–2028)**
+**B.Tech Computer Science and AI student | Applied AI and Python backend | PSIT Kanpur (2024-2028)**
 
-I build practical software with Python, APIs, React, and applied AI. My recent work includes payment data reconciliation, repeatable LLM evaluation, and cloud operations prototypes. I’m looking for software engineering and AI internship opportunities.
+I build practical software with Python, FastAPI, React, SQL, and applied AI. My recent work includes repeatable LLM evaluation, payment data reconciliation, and cloud operations prototypes. I’m seeking an Applied AI/LLM or Python backend internship in India and can start immediately for 30-40 hours per week over 3-6 months.
 
 ## Selected projects
 
