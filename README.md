@@ -1,28 +1,30 @@
 # Pratham Gupta
 
-**AI + Software Engineering | B.Tech student, PSIT Kanpur (2024–2028)**
+**Computer Science & AI student · Software engineering · PSIT Kanpur (2024–2028)**
 
-I build software projects around applied AI, evaluation, and data-driven systems. I’m interested in internship and early-career opportunities in AI and software engineering.
+I build practical software with Python, APIs, React, and applied AI. My recent work includes payment data reconciliation, repeatable LLM evaluation, and cloud operations prototypes. I’m looking for software engineering and AI internship opportunities.
 
-## Selected Projects
+## Selected projects
 
-- **[LLM Evaluation Lab](https://github.com/prathamforgelab/LLM-Evaluation-Lab)** — *Alpha.* A Python toolkit for repeatable prompt and model evaluations, with a CLI, FastAPI service, React interface, and paired-bootstrap experiment comparisons.  
+- **[Payflow Reconciliation Workbench](https://github.com/prathamforgelab/payflow-reconciliation-lab)** · [Open the live workbench](https://payflow-reconciliation-lab-pratham-stack-coders-projects.vercel.app/)  
+  A local-first CSV reconciliation tool: import ledger and processor exports, match records by payment ID, flag missing rows and amount, currency, or status differences, filter results, and export a review CSV. CSV data stays in the visitor’s browser. The repository also includes a FastAPI + SQLite service with signed mock webhooks, idempotency handling, and API docs.  
+  `Python` · `FastAPI` · `SQLite` · `JavaScript` · `CSV`
+
+- **[LLM Evaluation Lab](https://github.com/prathamforgelab/LLM-Evaluation-Lab)**  
+  A toolkit for repeatable prompt and model evaluation, including a CLI, FastAPI service, React interface, and paired-bootstrap experiment comparisons.  
   `Python` · `FastAPI` · `React` · `Vite`
 
-- **[GreenMind AI](https://github.com/Pratham-stack-coder/GreenMind-AI)** — *Early-stage prototype.* Explores multi-cloud telemetry, forecasting, and cost- and carbon-aware recommendations. Includes synthetic demo telemetry and a non-destructive scenario simulator.  
+- **[GreenMind AI](https://github.com/Pratham-stack-coder/GreenMind-AI)**  
+  An early-stage cloud operations prototype exploring telemetry forecasts, cost and carbon recommendations, and a non-destructive scenario simulator.  
   `Python` · `FastAPI` · `React` · `TypeScript` · `scikit-learn` · `LangGraph`
 
-- **[Industrial Failure Mechanism Discovery](https://github.com/Pratham-stack-coder/industrial-failure-mechanism-discovery)** — *B.Tech major research project, team of six.* Ranks candidate industrial failure explanations from temporal sensor and operations data using evidence and time relationships.  
-  `Python` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL`
+## Skills
 
-## Skills in Public Projects
-
-- **Implemented in project repositories:** Python, FastAPI, React, TypeScript, PostgreSQL
-- **Also used in project work:** scikit-learn, LangGraph, Docker Compose, pytest
+Python · TypeScript · JavaScript · SQL · FastAPI · REST APIs · React · SQLite · PostgreSQL · LLM evaluation · scikit-learn · Git · Docker Compose
 
 ## Education
 
-**Bachelor of Technology student**  
+**B.Tech student, Computer Science & AI**  
 Pranveer Singh Institute of Technology (PSIT), Kanpur · 2024–2028
 
 ## Contact
