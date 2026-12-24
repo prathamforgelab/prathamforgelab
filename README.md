@@ -6,7 +6,7 @@ I build practical software with Python, APIs, React, and applied AI. My recent w
 
 ## Selected projects
 
-- **[Payflow Reconciliation Workbench](https://github.com/prathamforgelab/payflow-reconciliation-lab)** · [Live workbench](https://payflow-reconciliation-lab-pratham-stack-coders-projects.vercel.app/) · [Walkthrough](https://prathamforgelab.github.io/Portfolio/assets/payflow-reconciliation-demo.mp4) — Browser-first CSV matching for ledger and processor exports, with exception review and CSV export. The companion FastAPI + SQLite API includes signed mock webhooks and duplicate-event handling. It does not connect to PayPal or move money.
+- **[Payflow Reconciliation Workbench](https://github.com/prathamforgelab/payflow-reconciliation-lab)** · [Live workbench](https://payflow-reconciliation-lab.vercel.app/) · [Walkthrough](https://prathamforgelab.github.io/Portfolio/assets/payflow-reconciliation-demo.mp4) — Browser-first CSV matching for ledger and processor exports, with exception review and CSV export. The companion FastAPI + SQLite API includes signed mock webhooks and duplicate-event handling. It does not connect to PayPal or move money.
 
 - **[LLM Evaluation Lab](https://github.com/prathamforgelab/LLM-Evaluation-Lab)** · [Read-only Vercel preview](https://llm-evaluation-lab.vercel.app/)
   Toolkit for JSONL validation, model evaluation, and paired-bootstrap comparisons, with a CLI, FastAPI API, Python SDK, and React interface. The local test suite passes 155 tests; the hosted preview uses labeled sample data.
