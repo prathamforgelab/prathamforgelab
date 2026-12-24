@@ -11,7 +11,7 @@ I build practical software with Python, APIs, React, and applied AI. My recent w
 - **[LLM Evaluation Lab](https://github.com/prathamforgelab/LLM-Evaluation-Lab)** · [Read-only Vercel preview](https://llm-evaluation-lab.vercel.app/)
   Toolkit for JSONL validation, model evaluation, and paired-bootstrap comparisons, with a CLI, FastAPI API, Python SDK, and React interface. The local test suite passes 155 tests; the hosted preview uses labeled sample data.
 
-- **[GreenMind AI](https://github.com/prathamforgelab/GreenMind-AI)** — Early-stage cloud operations prototype using synthetic telemetry, forecasts, and non-destructive scenario simulation. The current hosted page is not linked here because its Supabase sign-in and API configuration are missing.
+- **[GreenMind AI](https://github.com/prathamforgelab/GreenMind-AI)** · [Live sign-in app](https://green-mind-ai-ten.vercel.app/) — Early-stage cloud operations prototype using synthetic telemetry, forecasts, and non-destructive scenario simulation. Its backend health check is live; the current build has no LLM provider configured.
 
 ## Skills
 
