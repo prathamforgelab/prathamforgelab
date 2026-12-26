@@ -1,4 +1,4 @@
-<img align="right" width="160" src="assets/pratham-gupta-profile.jpg" alt="Professional portrait of Pratham Gupta" />
+ <img align="right" width="160" src="assets/pratham-gupta-profile.jpg" alt="Professional portrait of Pratham Gupta" />
 
 # Pratham Gupta
 
@@ -11,7 +11,7 @@ I build practical software with Python, FastAPI, React, SQL, and applied AI. My 
 - **[Payflow Reconciliation Workbench](https://github.com/prathamforgelab/payflow-reconciliation-lab)** · [Live workbench](https://payflow-reconciliation-lab.vercel.app/) · [Walkthrough](https://prathamforgelab.github.io/Portfolio/assets/payflow-reconciliation-demo.mp4) — Browser-first CSV matching for ledger and processor exports, with exception review and CSV export. The companion FastAPI + SQLite API includes signed mock webhooks and duplicate-event handling. It does not connect to PayPal or move money.
 
 - **[LLM Evaluation Lab](https://github.com/prathamforgelab/LLM-Evaluation-Lab)** · [Read-only Vercel preview](https://llm-evaluation-lab.vercel.app/)
-  Toolkit for JSONL validation, model evaluation, and paired-bootstrap comparisons, with a CLI, FastAPI API, Python SDK, and React interface. The local test suite passes 155 tests; the hosted preview uses labeled sample data.
+  Toolkit for JSONL validation, model evaluation, and paired-bootstrap comparisons, with a CLI, FastAPI API, Python SDK, and React interface. CI passes 155 tests across Python 3.11/3.12 on Linux and Windows; the hosted preview uses labeled sample data.
 
 - **[GreenMind AI](https://github.com/prathamforgelab/GreenMind-AI)** · [Live sign-in app](https://green-mind-ai-ten.vercel.app/) — Early-stage cloud operations prototype using synthetic telemetry, forecasts, and non-destructive scenario simulation. Its backend health check is live; the current build has no LLM provider configured.
 
