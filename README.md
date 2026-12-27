@@ -17,7 +17,11 @@ I build practical software with Python, FastAPI, React, SQL, and applied AI. My 
 
 ## Skills
 
-Python · TypeScript · JavaScript · SQL · FastAPI · REST APIs · React · SQLite · PostgreSQL · LLM evaluation · scikit-learn · Git · Docker Compose
+Python · TypeScript · JavaScript · SQL · FastAPI · REST APIs · React · SQLite · PostgreSQL · LLM evaluation · scikit-learn · Git · Docker Compose · Prompt Engineering · Generative AI
+
+## Credentials
+
+- **Craft Precise Prompts for AI Models** — IBM SkillsBuild · Issued December 27, 2026 · [Verify badge on Credly](https://www.credly.com/earner/earned/badge/cb5a2d57-d93c-4ef4-9c9e-6d7753058013) · [Certificate PDF](https://github.com/prathamforgelab/Portfolio/blob/main/assets/ibm-craft-precise-prompts-certificate.pdf)
 
 ## Education
 
